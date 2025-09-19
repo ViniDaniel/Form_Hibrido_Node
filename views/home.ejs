@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página Inicial</title>
+    <link rel="stylesheet" href="/css/home.css">
+  </head>
+  <body class="corpo">
+    <h1>Bem-vindo, <%= usuario.nome %>!</h1>
+    <p>Usuário cadastrado com sucesso.</p>
+    <div class="container">
+      <ul>
+        <li><b>Email:</b> <%= usuario.email %></li>
+        <li><b>Data de Nascimento:</b> <%= usuario.idade %></li>
+      </ul>
+    </div>
+    <div class="button">
+    <a href="/formulario">Cadastrar novo usuário</a>
+    </div>
+  </body>
+</html>

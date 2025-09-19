@@ -1,0 +1,102 @@
+.container {
+  max-width: 400px;         
+  margin: 50px auto;         
+  padding: 20px 30px;       
+  background-color: #d8d8d8;     
+  border: 1px solid #929292;     
+  border-radius: 12px;        
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;                  
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 400px;
+  margin: auto;
+  padding-top: 200px;
+}
+
+.form-group {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+label {
+      font-weight: bold;
+  margin-bottom: 5px;
+  min-width: 120px; 
+  text-align: right;
+  margin-right: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 5px;
+   padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.button button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+
+.button button[type="submit"] {
+  background-color: #4c6fce;
+  color: rgb(0, 0, 0);
+}
+
+.button button[type="submit"]:hover {
+  background-color: #142041;
+  transform: scale(1.05);
+  color: white;
+}
+
+.button button[type="reset"] {
+  background-color: #c41c10;
+  color: rgb(0, 0, 0);
+}
+
+.button button[type="reset"]:hover {
+  background-color: #5e0605;
+  transform: scale(1.05);
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .container {
+    max-width: 90%;
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .button {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .button button {
+    width: 100%;
+    font-size: 14px;
+  }
+}
